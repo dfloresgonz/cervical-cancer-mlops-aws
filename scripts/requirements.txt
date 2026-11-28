@@ -1,0 +1,4 @@
+boto3
+pandas==2.2.3
+kagglehub
+sagemaker>=2.230,<3

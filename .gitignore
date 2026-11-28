@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+node_modules/
+infra/cdk.out/
+cdk.context.json
+*.keras
+.env
+infra/cdk-outputs.json
+pipelines/build/

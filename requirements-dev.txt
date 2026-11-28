@@ -1,0 +1,11 @@
+pytest==8.3.5
+tensorflow==2.14.1
+numpy==1.26.4
+pandas==2.2.3
+pillow==10.4.0
+scikit-learn==1.4.2
+imbalanced-learn==0.12.4
+boto3
+sagemaker>=2.230,<3
+aws-cdk-lib==2.278.0
+constructs==10.8.1
